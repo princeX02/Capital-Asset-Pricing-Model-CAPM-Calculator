@@ -1,0 +1,9 @@
+pandas
+yfinance
+streamlit
+numpy
+datetime
+pandas-datareader
+pandas-datareader
+pandas_datareader
+plotly
